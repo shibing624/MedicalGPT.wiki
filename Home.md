@@ -4,4 +4,4 @@
 
 
 # English Docs
-1. [Model Training Details](https://github.com/shibing624/MedicalGPT/wiki/Model-training-details)
+1. [Model Training Details](https://github.com/shibing624/MedicalGPT/wiki/Training-Details)
