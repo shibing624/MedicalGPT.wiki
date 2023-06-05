@@ -1,4 +1,6 @@
-## The training script is in `scripts` directory:
+## Model Training Details
+
+The training script is in `scripts` directory:
 
 - First stage: PT (Continue PreTraining) `run_pt.sh`
 - Second stage: SFT (Supervised Fine-tuning) `run_sft.sh`
